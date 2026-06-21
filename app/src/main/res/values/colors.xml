@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette -->
+    <color name="md_primary">#FF6750A4</color>
+    <color name="md_on_primary">#FFFFFFFF</color>
+    <color name="md_primary_container">#FFEADDFF</color>
+    <color name="md_on_primary_container">#FF21005D</color>
+
+    <color name="md_secondary">#FF625B71</color>
+    <color name="md_on_secondary">#FFFFFFFF</color>
+    <color name="md_secondary_container">#FFE8DEF8</color>
+    <color name="md_on_secondary_container">#FF1D192B</color>
+
+    <color name="md_tertiary">#FF7D5260</color>
+    <color name="md_on_tertiary">#FFFFFFFF</color>
+    <color name="md_tertiary_container">#FFFFD8E4</color>
+    <color name="md_on_tertiary_container">#FF31111D</color>
+
+    <!-- Error -->
+    <color name="md_error">#FFB3261E</color>
+    <color name="md_on_error">#FFFFFFFF</color>
+    <color name="md_error_container">#FFF9DEDC</color>
+    <color name="md_on_error_container">#FF410E0B</color>
+
+    <!-- Surface -->
+    <color name="md_background">#FFFFFBFE</color>
+    <color name="md_on_background">#FF1C1B1F</color>
+    <color name="md_surface">#FFFFFBFE</color>
+    <color name="md_on_surface">#FF1C1B1F</color>
+    <color name="md_surface_variant">#FFE7E0EC</color>
+    <color name="md_on_surface_variant">#FF49454F</color>
+    <color name="md_outline">#FF79747E</color>
+
+    <!-- Calculator-specific (light mode) -->
+    <color name="calc_bg">#FFF7F2FA</color>
+    <color name="calc_display_text">#FF1C1B1F</color>
+    <color name="calc_expression_text">#FF49454F</color>
+    <color name="calc_digit_bg">#FFFFFFFF</color>
+    <color name="calc_digit_text">#FF1C1B1F</color>
+    <color name="calc_operator_bg">#FFEADDFF</color>
+    <color name="calc_operator_text">#FF21005D</color>
+    <color name="calc_action_bg">#FF625B71</color>
+    <color name="calc_action_text">#FFFFFFFF</color>
+    <color name="calc_equals_bg">#FF6750A4</color>
+    <color name="calc_equals_text">#FFFFFFFF</color>
+</resources>

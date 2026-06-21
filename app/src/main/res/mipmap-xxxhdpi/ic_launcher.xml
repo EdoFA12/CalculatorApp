@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Fallback launcher icon untuk API 24-25 (sebelum adaptive icon).
+    Untuk API 26+ system pakai adaptive icon dari mipmap-anydpi-v26.
+    Background filled purple, foreground = "=" symbol (sama dengan adaptive).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Background purple -->
+    <path
+        android:fillColor="#FF6750A4"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+    <!-- "=" symbol -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,40 L78,40 L78,48 L30,48 Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M30,60 L78,60 L78,68 L30,68 Z" />
+</vector>
